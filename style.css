@@ -1,0 +1,174 @@
+/* ====== reset & base ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ====== halaman ====== */
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #e7e2f5;
+  padding: 40px 16px;
+}
+
+/* ====== kartu utama ====== */
+.card {
+  position: relative;
+  width: 420px;
+  max-width: 100%;
+  background: #ffffff;
+  border-radius: 28px;
+  overflow: hidden;
+  padding: 50px 26px 70px;
+  box-shadow: 0 25px 60px rgba(80, 30, 60, 0.15);
+}
+
+/* ====== judul ====== */
+.title-box {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  border: 2px solid #d9d9d9;
+  border-radius: 6px;
+  padding: 26px 18px;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.title-box h1 {
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #1a1a1a;
+}
+
+.title-box h2 {
+  margin-top: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #1a1a1a;
+}
+
+/* ====== kotak isi ====== */
+.info-box {
+  position: relative;
+  z-index: 1;
+  background: #1a1a1a;
+  border-radius: 22px;
+  padding: 24px 22px;
+  margin-bottom: 55px;
+}
+
+.info-box:last-of-type {
+  margin-bottom: 0;
+}
+
+.info-box h3 {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #f4ecd8;
+  margin-bottom: 12px;
+}
+
+.info-box p {
+  font-size: 12.5px;
+  line-height: 1.8;
+  font-weight: 600;
+  color: #ece8f2;
+  text-align: justify;
+}
+
+/* kotak rata kiri (lebih lebar) */
+.box-left {
+  width: 100%;
+}
+
+/* kotak rata kanan (lebih sempit & geser ke kanan) */
+.box-right {
+  width: 82%;
+  margin-left: auto;
+  text-align: right;
+}
+
+.box-right h3 {
+  text-align: right;
+}
+
+.box-right p {
+  text-align: justify;
+}
+
+/* ====== dekorasi blob ====== */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+/* gumpalan merah marun di pojok atas */
+.blob-top-1 {
+  width: 230px;
+  height: 230px;
+  background: #9b3055;
+  top: -110px;
+  right: -80px;
+}
+
+.blob-top-2 {
+  width: 130px;
+  height: 130px;
+  background: #9b3055;
+  top: -50px;
+  right: 100px;
+}
+
+/* lingkaran hitam di sisi kiri */
+.blob-circle-black {
+  width: 170px;
+  height: 170px;
+  background: #1a1a1a;
+  top: 165px;
+  left: -90px;
+}
+
+/* gumpalan merah marun di pojok bawah */
+.blob-bottom-left {
+  width: 190px;
+  height: 150px;
+  background: #9b3055;
+  bottom: -60px;
+  left: -70px;
+}
+
+.blob-bottom-right {
+  width: 150px;
+  height: 150px;
+  background: #9b3055;
+  bottom: -75px;
+  right: -50px;
+}
+
+/* ====== responsif ====== */
+@media (max-width: 460px) {
+  .card {
+    padding: 40px 18px 60px;
+  }
+
+  .title-box h1 {
+    font-size: 30px;
+  }
+
+  .info-box {
+    margin-bottom: 45px;
+  }
+}
